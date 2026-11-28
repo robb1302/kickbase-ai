@@ -1,15 +1,15 @@
 ﻿verein;position;spieler;slug;spieler_ID;profil_URL
 Bayern München;1;Jonas Urbig;jonas-urbig;26101;https://www.ligainsider.de/jonas-urbig_26101/
-Bayern München;2;Konrad Laimer;konrad-laimer;6324;https://www.ligainsider.de/konrad-laimer_6324/
-Bayern München;3;Jonathan Tah;jonathan-tah;2385;https://www.ligainsider.de/jonathan-tah_2385/
-Bayern München;4;Minjae Kim;minjae-kim;27022;https://www.ligainsider.de/minjae-kim_27022/
+Bayern München;2;Sacha Boey;sacha-boey;23034;https://www.ligainsider.de/sacha-boey_23034/
+Bayern München;3;Minjae Kim;minjae-kim;27022;https://www.ligainsider.de/minjae-kim_27022/
+Bayern München;4;Jonathan Tah;jonathan-tah;2385;https://www.ligainsider.de/jonathan-tah_2385/
 Bayern München;5;Josip Stanisic;josip-stanisic;20102;https://www.ligainsider.de/josip-stanisic_20102/
 Bayern München;6;Joshua Kimmich;joshua-kimmich;5768;https://www.ligainsider.de/joshua-kimmich_5768/
 Bayern München;7;Tom Bischof;tom-bischof;26133;https://www.ligainsider.de/tom-bischof_26133/
 Bayern München;8;Aleksandar Pavlovic;aleksandar-pavlovic;35918;https://www.ligainsider.de/aleksandar-pavlovic_35918/
-Bayern München;9;Tim Binder;tim-binder;39009;https://www.ligainsider.de/tim-binder_39009/
-Bayern München;10;Lennart Karl;lennart-karl;38411;https://www.ligainsider.de/lennart-karl_38411/
-Bayern München;11;Nathaniel Brown;nathaniel-brown;35857;https://www.ligainsider.de/nathaniel-brown_35857/
+Bayern München;9;Lennart Karl;lennart-karl;38411;https://www.ligainsider.de/lennart-karl_38411/
+Bayern München;10;Noah Codjo Evora;noah-codjo-evora;39094;https://www.ligainsider.de/noah-codjo-evora_39094/
+Bayern München;11;Bara Sapoko Ndiaye;bara-sapoko-ndiaye;38779;https://www.ligainsider.de/bara-sapoko-ndiaye_38779/
 Borussia Dortmund;1;Gregor Kobel;gregor-kobel;9357;https://www.ligainsider.de/gregor-kobel_9357/
 Borussia Dortmund;2;Joane Gadou;joane-gadou;37021;https://www.ligainsider.de/joane-gadou_37021/
 Borussia Dortmund;3;Waldemar Anton;waldemar-anton;5837;https://www.ligainsider.de/waldemar-anton_5837/
@@ -48,12 +48,12 @@ VfB Stuttgart;2;Luca Jaquez;luca-jaquez;38305;https://www.ligainsider.de/luca-ja
 VfB Stuttgart;3;Julian Chabot;julian-chabot;12583;https://www.ligainsider.de/julian-chabot_12583/
 VfB Stuttgart;4;Ramon Hendriks;ramon-hendriks;23957;https://www.ligainsider.de/ramon-hendriks_23957/
 VfB Stuttgart;5;Jamie Leweling;jamie-leweling;21336;https://www.ligainsider.de/jamie-leweling_21336/
-VfB Stuttgart;6;Grischa Proemel;grischa-proemel;5816;https://www.ligainsider.de/grischa-proemel_5816/
-VfB Stuttgart;7;Angelo Stiller;angelo-stiller;20766;https://www.ligainsider.de/angelo-stiller_20766/
-VfB Stuttgart;8;Maximilian Mittelstaedt;maximilian-mittelstaedt;6206;https://www.ligainsider.de/maximilian-mittelstaedt_6206/
-VfB Stuttgart;9;Deniz Undav;deniz-undav;19154;https://www.ligainsider.de/deniz-undav_19154/
+VfB Stuttgart;6;Atakan Karazor;atakan-karazor;10442;https://www.ligainsider.de/atakan-karazor_10442/
+VfB Stuttgart;7;Grischa Proemel;grischa-proemel;5816;https://www.ligainsider.de/grischa-proemel_5816/
+VfB Stuttgart;8;Nikolas Nartey;nikolas-nartey;13737;https://www.ligainsider.de/nikolas-nartey_13737/
+VfB Stuttgart;9;Maximilian Mittelstaedt;maximilian-mittelstaedt;6206;https://www.ligainsider.de/maximilian-mittelstaedt_6206/
 VfB Stuttgart;10;Ermedin Demirovic;ermedin-demirovic;24166;https://www.ligainsider.de/ermedin-demirovic_24166/
-VfB Stuttgart;11;Chris Fuehrich;chris-fuehrich;18542;https://www.ligainsider.de/chris-fuehrich_18542/
+VfB Stuttgart;11;Deniz Undav;deniz-undav;19154;https://www.ligainsider.de/deniz-undav_19154/
 TSG Hoffenheim;1;Oliver Baumann;oliver-baumann;567;https://www.ligainsider.de/oliver-baumann_567/
 TSG Hoffenheim;2;Vladimir Coufal;vladimir-coufal;11929;https://www.ligainsider.de/vladimir-coufal_11929/
 TSG Hoffenheim;3;Koki Machida;koki-machida;35863;https://www.ligainsider.de/koki-machida_35863/
@@ -66,16 +66,16 @@ TSG Hoffenheim;9;Andrej Kramaric;andrej-kramaric;2439;https://www.ligainsider.de
 TSG Hoffenheim;10;Tim Lemperle;tim-lemperle;23854;https://www.ligainsider.de/tim-lemperle_23854/
 TSG Hoffenheim;11;Adam Daghim;adam-daghim;37622;https://www.ligainsider.de/adam-daghim_37622/
 Mainz 05;1;Robin Zentner;robin-zentner;3298;https://www.ligainsider.de/robin-zentner_3298/
-Mainz 05;2;Danny Da Costa;danny-da-costa;650;https://www.ligainsider.de/danny-da-costa_650/
+Mainz 05;2;Stefan Posch;stefan-posch;12798;https://www.ligainsider.de/stefan-posch_12798/
 Mainz 05;3;Fabio Gruber;fabio-gruber;26579;https://www.ligainsider.de/fabio-gruber_26579/
 Mainz 05;4;Kacper Potulski;kacper-potulski;38608;https://www.ligainsider.de/kacper-potulski_38608/
 Mainz 05;5;Anthony Caci;anthony-caci;26102;https://www.ligainsider.de/anthony-caci_26102/
 Mainz 05;6;Kaishu Sano;kaishu-sano;36958;https://www.ligainsider.de/kaishu-sano_36958/
-Mainz 05;7;Nadiem Amiri;nadiem-amiri;5815;https://www.ligainsider.de/nadiem-amiri_5815/
-Mainz 05;8;Silvan Widmer;silvan-widmer;1938;https://www.ligainsider.de/silvan-widmer_1938/
-Mainz 05;9;Ransford Koenigsdoerffer;ransford-koenigsdoerffer;23911;https://www.ligainsider.de/ransford-koenigsdoerffer_23911/
-Mainz 05;10;Phillip Tietz;phillip-tietz;7480;https://www.ligainsider.de/phillip-tietz_7480/
-Mainz 05;11;Sheraldo Becker;sheraldo-becker;20640;https://www.ligainsider.de/sheraldo-becker_20640/
+Mainz 05;7;Eric Martel;eric-martel;20728;https://www.ligainsider.de/eric-martel_20728/
+Mainz 05;8;Nadiem Amiri;nadiem-amiri;5815;https://www.ligainsider.de/nadiem-amiri_5815/
+Mainz 05;9;Silvan Widmer;silvan-widmer;1938;https://www.ligainsider.de/silvan-widmer_1938/
+Mainz 05;10;Sheraldo Becker;sheraldo-becker;20640;https://www.ligainsider.de/sheraldo-becker_20640/
+Mainz 05;11;Ransford Koenigsdoerffer;ransford-koenigsdoerffer;23911;https://www.ligainsider.de/ransford-koenigsdoerffer_23911/
 Gladbach;1;Daniel Batz;daniel-batz;499;https://www.ligainsider.de/daniel-batz_499/
 Gladbach;2;Kevin Diks;kevin-diks;11591;https://www.ligainsider.de/kevin-diks_11591/
 Gladbach;3;Philipp Sander;philipp-sander;18612;https://www.ligainsider.de/philipp-sander_18612/
@@ -121,14 +121,14 @@ FC Augsburg;9;Anton Kade;anton-kade;26138;https://www.ligainsider.de/anton-kade_
 FC Augsburg;10;Michael Gregoritsch;michael-gregoritsch;1512;https://www.ligainsider.de/michael-gregoritsch_1512/
 FC Augsburg;11;Alexis Claude Maurice;alexis-claude-maurice;20630;https://www.ligainsider.de/alexis-claude-maurice_20630/
 Union Berlin;1;Frederik Roennow;frederik-roennow;7943;https://www.ligainsider.de/frederik-roennow_7943/
-Union Berlin;2;Christopher Trimmel;christopher-trimmel;5713;https://www.ligainsider.de/christopher-trimmel_5713/
+Union Berlin;2;Janik Haberer;janik-haberer;3616;https://www.ligainsider.de/janik-haberer_3616/
 Union Berlin;3;Leopold Querfeld;leopold-querfeld;27234;https://www.ligainsider.de/leopold-querfeld_27234/
-Union Berlin;4;Janik Haberer;janik-haberer;3616;https://www.ligainsider.de/janik-haberer_3616/
-Union Berlin;5;Marvin Friedrich;marvin-friedrich;3296;https://www.ligainsider.de/marvin-friedrich_3296/
-Union Berlin;6;Derrick Koehn;derrick-koehn;14385;https://www.ligainsider.de/derrick-koehn_14385/
+Union Berlin;4;Marvin Friedrich;marvin-friedrich;3296;https://www.ligainsider.de/marvin-friedrich_3296/
+Union Berlin;5;Derrick Koehn;derrick-koehn;14385;https://www.ligainsider.de/derrick-koehn_14385/
+Union Berlin;6;Kastriot Imeri;kastriot-imeri;36339;https://www.ligainsider.de/kastriot-imeri_36339/
 Union Berlin;7;Michel Aebischer;michel-aebischer;12508;https://www.ligainsider.de/michel-aebischer_12508/
 Union Berlin;8;Andras Schaefer;andras-schaefer;27369;https://www.ligainsider.de/andras-schaefer_27369/
-Union Berlin;9;Kastriot Imeri;kastriot-imeri;36339;https://www.ligainsider.de/kastriot-imeri_36339/
+Union Berlin;9;Wooyeong Jeong;wooyeong-jeong;14145;https://www.ligainsider.de/wooyeong-jeong_14145/
 Union Berlin;10;Oliver Burke;oliver-burke;11325;https://www.ligainsider.de/oliver-burke_11325/
 Union Berlin;11;Andrej Ilic;andrej-ilic;37532;https://www.ligainsider.de/andrej-ilic_37532/
 Eintracht Frankfurt;1;Noah Atubolu;noah-atubolu;22000;https://www.ligainsider.de/noah-atubolu_22000/
@@ -137,22 +137,22 @@ Eintracht Frankfurt;3;Robin Koch;robin-koch;12490;https://www.ligainsider.de/rob
 Eintracht Frankfurt;4;Lilian Brassier;lilian-brassier;24489;https://www.ligainsider.de/lilian-brassier_24489/
 Eintracht Frankfurt;5;Elias Baum;elias-baum;35727;https://www.ligainsider.de/elias-baum_35727/
 Eintracht Frankfurt;6;Ritsu Doan;ritsu-doan;22974;https://www.ligainsider.de/ritsu-doan_22974/
-Eintracht Frankfurt;7;Raphael Onyedika;raphael-onyedika;26786;https://www.ligainsider.de/raphael-onyedika_26786/
-Eintracht Frankfurt;8;Noel Aseko;noel-aseko;36931;https://www.ligainsider.de/noel-aseko_36931/
+Eintracht Frankfurt;7;Mario Goetze;mario-goetze;501;https://www.ligainsider.de/mario-goetze_501/
+Eintracht Frankfurt;8;Raphael Onyedika;raphael-onyedika;26786;https://www.ligainsider.de/raphael-onyedika_26786/
 Eintracht Frankfurt;9;Fares Chaibi;fares-chaibi;35910;https://www.ligainsider.de/fares-chaibi_35910/
 Eintracht Frankfurt;10;Younes Ebnoutalib;younes-ebnoutalib;38489;https://www.ligainsider.de/younes-ebnoutalib_38489/
 Eintracht Frankfurt;11;Jonathan Burkardt;jonathan-burkardt;19272;https://www.ligainsider.de/jonathan-burkardt_19272/
 Hamburger SV;1;Daniel Heuer Fernandes;daniel-heuer-fernandes;6379;https://www.ligainsider.de/daniel-heuer-fernandes_6379/
-Hamburger SV;2;Nicolas Capaldo;nicolas-capaldo;26628;https://www.ligainsider.de/nicolas-capaldo_26628/
-Hamburger SV;3;Mario Vuskovic;mario-vuskovic;27206;https://www.ligainsider.de/mario-vuskovic_27206/
-Hamburger SV;4;Warmed Omari;warmed-omari;25626;https://www.ligainsider.de/warmed-omari_25626/
-Hamburger SV;5;Zakaria El Ouahdi;zakaria-el-ouahdi;38592;https://www.ligainsider.de/zakaria-el-ouahdi_38592/
-Hamburger SV;6;Albert Groenbaek;albert-groenbaek;35437;https://www.ligainsider.de/albert-groenbaek_35437/
-Hamburger SV;7;Martin Adeline;martin-adeline;38937;https://www.ligainsider.de/martin-adeline_38937/
-Hamburger SV;8;Louis Lemke;louis-lemke;38811;https://www.ligainsider.de/louis-lemke_38811/
-Hamburger SV;9;David Moller Wolfe;david-moller-wolfe;37717;https://www.ligainsider.de/david-moller-wolfe_37717/
+Hamburger SV;2;Zakaria El Ouahdi;zakaria-el-ouahdi;38592;https://www.ligainsider.de/zakaria-el-ouahdi_38592/
+Hamburger SV;3;Sebastiaan Bornauw;sebastiaan-bornauw;18822;https://www.ligainsider.de/sebastiaan-bornauw_18822/
+Hamburger SV;4;Mario Vuskovic;mario-vuskovic;27206;https://www.ligainsider.de/mario-vuskovic_27206/
+Hamburger SV;5;Warmed Omari;warmed-omari;25626;https://www.ligainsider.de/warmed-omari_25626/
+Hamburger SV;6;David Moller Wolfe;david-moller-wolfe;37717;https://www.ligainsider.de/david-moller-wolfe_37717/
+Hamburger SV;7;Alexander Roessing Lelesiit;alexander-roessing-lelesiit;38495;https://www.ligainsider.de/alexander-roessing-lelesiit_38495/
+Hamburger SV;8;Martin Adeline;martin-adeline;38937;https://www.ligainsider.de/martin-adeline_38937/
+Hamburger SV;9;Louis Lemke;louis-lemke;38811;https://www.ligainsider.de/louis-lemke_38811/
 Hamburger SV;10;Patson Daka;patson-daka;16774;https://www.ligainsider.de/patson-daka_16774/
-Hamburger SV;11;Alexander Roessing Lelesiit;alexander-roessing-lelesiit;38495;https://www.ligainsider.de/alexander-roessing-lelesiit_38495/
+Hamburger SV;11;Albert Groenbaek;albert-groenbaek;35437;https://www.ligainsider.de/albert-groenbaek_35437/
 Werder Bremen;1;Karl Hein;karl-hein;25603;https://www.ligainsider.de/karl-hein_25603/
 Werder Bremen;2;Arthur;arthur;35904;https://www.ligainsider.de/arthur_35904/
 Werder Bremen;3;Amos Pieper;amos-pieper;7061;https://www.ligainsider.de/amos-pieper_7061/
@@ -169,11 +169,11 @@ SC Paderborn;2;Jano Ter Horst;jano-ter-horst;36702;https://www.ligainsider.de/ja
 SC Paderborn;3;Tjark Scheller;tjark-scheller;36890;https://www.ligainsider.de/tjark-scheller_36890/
 SC Paderborn;4;Mattes Hansen;mattes-hansen;35894;https://www.ligainsider.de/mattes-hansen_35894/
 SC Paderborn;5;Laurin Curda;laurin-curda;36261;https://www.ligainsider.de/laurin-curda_36261/
-SC Paderborn;6;Tom Baack;tom-baack;7463;https://www.ligainsider.de/tom-baack_7463/
-SC Paderborn;7;Santiago Castaneda;santiago-castaneda;37450;https://www.ligainsider.de/santiago-castaneda_37450/
-SC Paderborn;8;Gabriel Vidovic;gabriel-vidovic;26231;https://www.ligainsider.de/gabriel-vidovic_26231/
-SC Paderborn;9;Raphael Obermair;raphael-obermair;12780;https://www.ligainsider.de/raphael-obermair_12780/
-SC Paderborn;10;Ruben Mueller;ruben-mueller;37563;https://www.ligainsider.de/ruben-mueller_37563/
+SC Paderborn;6;Santiago Castaneda;santiago-castaneda;37450;https://www.ligainsider.de/santiago-castaneda_37450/
+SC Paderborn;7;Tom Baack;tom-baack;7463;https://www.ligainsider.de/tom-baack_7463/
+SC Paderborn;8;Raphael Obermair;raphael-obermair;12780;https://www.ligainsider.de/raphael-obermair_12780/
+SC Paderborn;9;Ruben Mueller;ruben-mueller;37563;https://www.ligainsider.de/ruben-mueller_37563/
+SC Paderborn;10;Steffen Tigges;steffen-tigges;15810;https://www.ligainsider.de/steffen-tigges_15810/
 SC Paderborn;11;Stefano Marino;stefano-marino;27339;https://www.ligainsider.de/stefano-marino_27339/
 SV Elversberg;1;Nicolas Kristof;nicolas-kristof;26473;https://www.ligainsider.de/nicolas-kristof_26473/
 SV Elversberg;2;Jan Gyamerah;jan-gyamerah;5825;https://www.ligainsider.de/jan-gyamerah_5825/
@@ -191,9 +191,9 @@ FC Schalke;2;Junior Dina Ebimbe;junior-dina-ebimbe;26881;https://www.ligainsider
 FC Schalke;3;Nikola Katic;nikola-katic;23002;https://www.ligainsider.de/nikola-katic_23002/
 FC Schalke;4;Hasan Kurucay;hasan-kurucay;35927;https://www.ligainsider.de/hasan-kurucay_35927/
 FC Schalke;5;Vitalie Becker;vitalie-becker;37365;https://www.ligainsider.de/vitalie-becker_37365/
-FC Schalke;6;Dejan Ljubicic;dejan-ljubicic;24396;https://www.ligainsider.de/dejan-ljubicic_24396/
-FC Schalke;7;Kenan Karaman;kenan-karaman;2676;https://www.ligainsider.de/kenan-karaman_2676/
-FC Schalke;8;Soufiane El Faouzi;soufiane-el-faouzi;26067;https://www.ligainsider.de/soufiane-el-faouzi_26067/
-FC Schalke;9;Heechan Hwang;heechan-hwang;12138;https://www.ligainsider.de/heechan-hwang_12138/
-FC Schalke;10;Junior Adamu;junior-adamu;24620;https://www.ligainsider.de/junior-adamu_24620/
-FC Schalke;11;Adil Aouchiche;adil-aouchiche;22176;https://www.ligainsider.de/adil-aouchiche_22176/
+FC Schalke;6;Soufiane El Faouzi;soufiane-el-faouzi;26067;https://www.ligainsider.de/soufiane-el-faouzi_26067/
+FC Schalke;7;Dejan Ljubicic;dejan-ljubicic;24396;https://www.ligainsider.de/dejan-ljubicic_24396/
+FC Schalke;8;Adil Aouchiche;adil-aouchiche;22176;https://www.ligainsider.de/adil-aouchiche_22176/
+FC Schalke;9;Junior Adamu;junior-adamu;24620;https://www.ligainsider.de/junior-adamu_24620/
+FC Schalke;10;Edin Dzeko;edin-dzeko;4755;https://www.ligainsider.de/edin-dzeko_4755/
+FC Schalke;11;Kenan Karaman;kenan-karaman;2676;https://www.ligainsider.de/kenan-karaman_2676/

@@ -1,67 +1,70 @@
 ﻿ligainsider_id;spieler;alternative_fuer_id;quelle
-613;Zieler;2626;1_fc_köln.html
-35249;Jóhannesson;19202;1_fc_köln.html
-38547;M. El Mala;19202;1_fc_köln.html
+23949;Lochoshvili;20244;1_fc_köln.html
+21998;Thielmann;38632;1_fc_köln.html
+35249;Jóhannesson;38448;1_fc_köln.html
+23720;Ache;19202;1_fc_köln.html
+38945;Heskey;38546;1_fc_köln.html
 23862;Tillman;36300;bayer_leverkusen.html
 20616;Diaby;36300;bayer_leverkusen.html
-11541;Upamecano;27022;bayern_münchen.html
-26128;Ito;39009;bayern_münchen.html
-38779;Ndiaye;39009;bayern_münchen.html
-23034;Boey;39009;bayern_münchen.html
-39094;Codjo-Evora;39009;bayern_münchen.html
+6324;Laimer;38411;bayern_münchen.html
+35857;Brown;38411;bayern_münchen.html
+22566;Luis Díaz;38779;bayern_münchen.html
 18478;Ryerson;38153;borussia_dortmund.html
 22570;Silva;10454;borussia_dortmund.html
 2020;Sabitzer;20804;borussia_dortmund.html
-38762;Kosugi;35727;eintracht_frankfurt.html
-37210;Højlund;36931;eintracht_frankfurt.html
-501;Götze;36931;eintracht_frankfurt.html
-35949;Uzun;38489;eintracht_frankfurt.html
+38531;Iličević;22974;eintracht_frankfurt.html
+36931;Aséko;501;eintracht_frankfurt.html
+38710;Amaimouni;38489;eintracht_frankfurt.html
 38168;Schnitzer;12771;fc_augsburg.html
 27354;Ibrahimović;20630;fc_augsburg.html
 38514;Ayhan;26881;fc_schalke.html
 16537;Gosens;37365;fc_schalke.html
-38876;Tanaka;12138;fc_schalke.html
 16217;Sylla;24620;fc_schalke.html
-4755;Džeko;24620;fc_schalke.html
+38876;Tanaka;4755;fc_schalke.html
+12138;Hee Chan;2676;fc_schalke.html
 27204;Itakura;38869;gladbach.html
 38828;Nguefack;10416;gladbach.html
 34927;Herold;24405;gladbach.html
 38537;Fleck;23248;gladbach.html
 6321;Kleindienst;36130;gladbach.html
-18822;Bornauw;27206;hamburger_sv.html
-38678;Nandja;38811;hamburger_sv.html
-20728;Martel;650;mainz_05.html
-12798;Posch;26579;mainz_05.html
-38930;Nakuzola;1938;mainz_05.html
-20674;Nebel;23911;mainz_05.html
+7056;Jatta;38592;hamburger_sv.html
+38517;Stange;38495;hamburger_sv.html
+24438;Fábio Vieira;38811;hamburger_sv.html
+39019;Moffi;16774;hamburger_sv.html
+650;da Costa;38608;mainz_05.html
+7480;Tietz;20728;mainz_05.html
+20674;Nebel;1938;mainz_05.html
+24960;Hollerbach;20640;mainz_05.html
 21202;Lee;23911;mainz_05.html
 5680;Henrichs;15835;rb_leipzig.html
 18640;Baumgartner;12446;rb_leipzig.html
 24546;Reitz;38383;rb_leipzig.html
 36962;Gomis;37124;rb_leipzig.html
 6593;Höler;37105;sc_freiburg.html
-20424;Pieringer;37563;sc_paderborn.html
-37353;Zeitler;37563;sc_paderborn.html
-24815;Futkeu;35765;sv_elversberg.html
+10508;Götze;7463;sc_paderborn.html
+38855;Sticker;12780;sc_paderborn.html
+26231;Vidović;37563;sc_paderborn.html
+2391;Michel;15810;sc_paderborn.html
+37353;Zeitler;27339;sc_paderborn.html
+6545;Condé;5825;sv_elversberg.html
+38679;Adam;26087;sv_elversberg.html
+26346;Sirch;27483;sv_elversberg.html
+36005;Schmahl;36948;sv_elversberg.html
 36946;Campbell;36255;sv_elversberg.html
-38111;Zimmerschied;36255;sv_elversberg.html
 37065;Lenz;37794;tsg_hoffenheim.html
 24095;Hložek;27420;tsg_hoffenheim.html
 21986;Asllani;2439;tsg_hoffenheim.html
 26236;Wimmer;37622;tsg_hoffenheim.html
-27560;Kemlein;5713;union_berlin.html
-26243;Rothe;14385;union_berlin.html
-14145;Jeong;36339;union_berlin.html
-6374;Skarke;11325;union_berlin.html
-38708;Gray;11325;union_berlin.html
-36816;Jeltsch;38305;vfb_stuttgart.html
-18427;Vagnoman;21336;vfb_stuttgart.html
-10442;Karazor;5816;vfb_stuttgart.html
-13737;Nartey;5816;vfb_stuttgart.html
-38662;Spalt;20766;vfb_stuttgart.html
-37086;El Khannouss;19154;vfb_stuttgart.html
-26158;Pejčinović;24166;vfb_stuttgart.html
-24512;Tiago Tomás;18542;vfb_stuttgart.html
+36465;Ljubičić;3616;union_berlin.html
+27560;Kemlein;36339;union_berlin.html
+6374;Skarke;14145;union_berlin.html
+5713;Trimmel;11325;union_berlin.html
+38708;Gray;37532;union_berlin.html
+37086;El Khannouss;23957;vfb_stuttgart.html
+18542;Führich;10442;vfb_stuttgart.html
+20766;Stiller;13737;vfb_stuttgart.html
+24512;Tiago Tomás;24166;vfb_stuttgart.html
+26158;Pejčinović;19154;vfb_stuttgart.html
 1720;Weiser;36310;werder_bremen.html
 18071;Itten;38831;werder_bremen.html
 35359;Lynen;25841;werder_bremen.html
