@@ -1,5 +1,13 @@
 # kickbase-ai
 
+## Kickbase-Dashboard
+
+Die Streamlit-App ist in drei Seiten gegliedert: Übersicht, Marktbewegung und Spielersuche. Gemeinsame Filter stehen in der Seitenleiste. Lokal startest du sie mit:
+
+```powershell
+streamlit run streamlit_app.py
+```
+
 ## Lokales Kickbase-Update
 
 1. Den neuen `Strg+A`-Export als `data/raw/kickbase-22-09-26` ablegen und die vorhandene Datei ersetzen.
