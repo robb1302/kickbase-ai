@@ -288,6 +288,13 @@ status_expander = st.expander("LigaInsider-Datenstatus", expanded=False)
 if ligainsider_status.empty:
     status_expander.info("Abrufstatus wird beim nächsten Datenlauf erfasst.")
 else:
+    if "team_id" in ligainsider_status:
+        ligainsider_status["team_id"] = (
+            ligainsider_status["team_id"].astype("string").str.strip()
+        )
+        ligainsider_status = ligainsider_status.loc[
+            ligainsider_status["team_id"].str.fullmatch(r"\d+", na=False)
+        ].drop_duplicates("team_id", keep="last")
     status_columns = [
         "verein", "kader_status", "startelf_status", "alternativen_status", "details"
     ]

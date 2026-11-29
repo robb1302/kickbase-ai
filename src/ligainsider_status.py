@@ -21,7 +21,12 @@ def load_status() -> pd.DataFrame:
             status[column] = pd.Series("", index=status.index, dtype="string")
         else:
             status[column] = status[column].fillna("").astype("string")
-    return status[STATUS_COLUMNS]
+    # Ignore damaged/legacy rows without a numeric team ID and collapse any
+    # duplicates left by interrupted updates or manual CSV merges.
+    status["team_id"] = status["team_id"].str.strip()
+    status = status.loc[status["team_id"].str.fullmatch(r"\d+", na=False)].copy()
+    status = status.drop_duplicates("team_id", keep="last")
+    return status[STATUS_COLUMNS].reset_index(drop=True)
 
 
 def update_status(
