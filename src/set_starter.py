@@ -7,6 +7,7 @@ PLAYER_DATA = Path("data/processed/kickbase_maik_ligainsider.csv")
 STARTELF = Path("data/matchday/bundesliga_startelf.csv")
 OUTPUT = Path("data/final/final.csv")
 ALIASES = Path("config/player_name_aliases.csv")
+UNMATCHED_OUTPUT = Path("data/matchday/startelf_unmatched.csv")
 
 
 def normalize(name):
@@ -90,7 +91,14 @@ def previous_flag(column):
 kb["startelf"] = (
     kb["_key"].isin(set(se_keys)) if not se.empty else previous_flag("startelf")
 )
-unmatched = se.loc[~se_keys.isin(kb["_key"]), "spieler"].drop_duplicates()
+unmatched = se.loc[
+    ~se_keys.isin(kb["_key"]),
+    [
+        column
+        for column in ("verein", "position", "spieler", "slug", "spieler_ID", "profil_URL")
+        if column in se
+    ],
+].drop_duplicates([column for column in ("verein", "spieler") if column in se])
 
 # Hilfsspalte entfernen
 kb = kb.drop(columns="_key")
@@ -103,7 +111,14 @@ kb.to_csv(
     index=False,
     encoding="utf-8-sig"
 )
+UNMATCHED_OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+unmatched.to_csv(UNMATCHED_OUTPUT, sep=";", index=False, encoding="utf-8-sig")
 
 print(f"Startelf: {kb['startelf'].sum()} / {len(kb)} Spieler")
 if not unmatched.empty:
-    print(f"Nicht in der Spielerdatenbank: {', '.join(unmatched)}")
+    print(
+        "Nicht gematchte Startspieler: "
+        + ", ".join(unmatched["spieler"].drop_duplicates().astype(str))
+    )
+else:
+    print("Alle Startspieler wurden einem Kickbase-Spieler zugeordnet.")

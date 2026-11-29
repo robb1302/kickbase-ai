@@ -1,4 +1,6 @@
 """Overview page with freshness and a compact market summary."""
+from pathlib import Path
+
 import pandas as pd
 import streamlit as st
 from dashboard_common import load_data, load_update_status, filtered_players, player_table
@@ -15,6 +17,18 @@ with links:
 
 if pd.notna(last_update):
     st.caption(f"Datenstand: {last_update.strftime('%d.%m.%Y %H:%M UTC')}")
+
+lineup_path = Path("data/matchday/bundesliga_startelf.csv")
+unmatched_path = Path("data/matchday/startelf_unmatched.csv")
+if lineup_path.exists() and unmatched_path.exists():
+    lineup = pd.read_csv(lineup_path, sep=";", encoding="utf-8-sig")
+    unmatched = pd.read_csv(unmatched_path, sep=";", encoding="utf-8-sig")
+    st.subheader("Nicht gematchte Startspieler")
+    st.caption(f"{len(lineup) - len(unmatched)} von {len(lineup)} Startspielern zugeordnet.")
+    if unmatched.empty:
+        st.success("Aktuell gibt es keine nicht gematchten Startspieler.")
+    else:
+        st.dataframe(unmatched, width="stretch", hide_index=True)
 
 updates = load_update_status()
 if not updates.empty and {"step", "status"}.issubset(updates.columns):
