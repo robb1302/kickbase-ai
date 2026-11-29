@@ -518,33 +518,84 @@ with st.container(horizontal=True, horizontal_alignment="distribute"):
         border=True,
     )
 
-movers = scope.dropna(subset=["trend_measure"])
-rise_data = movers[movers["trend_measure"] > 0].nlargest(10, "trend_measure").copy()
-fall_data = movers[movers["trend_measure"] < 0].nsmallest(10, "trend_measure").copy()
-for frame in (rise_data, fall_data):
-    frame["trend_value"] = frame["trend_measure"]
+player_limit = st.slider(
+    "Spieler je Block",
+    min_value=5,
+    max_value=50,
+    value=15,
+    step=5,
+    key="market_mover_limit",
+)
+movers = scope.dropna(subset=["trend_value", "trend_percent"]).copy()
+rise_candidates = movers[movers["trend_value"] > 0]
+fall_candidates = movers[movers["trend_value"] < 0]
+rise_data = rise_candidates.nlargest(player_limit, "trend_percent")
+fall_data = fall_candidates.nsmallest(player_limit, "trend_percent")
 
-rise_col, fall_col = st.columns(2, gap="small")
-with rise_col:
-    with st.container(border=True):
-        st.markdown("**Top Marktanstiege**")
-        player_table(
-            rise_data,
-            ["spieler", "team", "marktwert", "trend_value"],
-            height=340,
-            trend_label=trend_display_label,
-            trend_format=trend_display_format,
-        )
-with fall_col:
-    with st.container(border=True):
-        st.markdown("**Top Marktabstiege**")
-        player_table(
-            fall_data,
-            ["spieler", "team", "marktwert", "trend_value"],
-            height=340,
-            trend_label=trend_display_label,
-            trend_format=trend_display_format,
-        )
+
+def market_movement_chart(
+    data: pd.DataFrame, title: str, color_scale: list[str]
+):
+    if data.empty:
+        st.info("F\u00fcr diese Filter gibt es keine passenden Marktwertbewegungen.")
+        return
+    plot_data = data.copy().sort_values("trend_percent", ascending=False, key=lambda values: values.abs())
+    plot_data["trend_mio"] = plot_data["trend_value"] / 1_000_000
+    plot_data["relative_percent"] = plot_data["trend_percent"].abs()
+    plot_data["trend_label"] = plot_data["trend_value"].map(
+        lambda value: f"{value / 1_000_000:+.2f} Mio. \u20ac"
+    )
+    fig = px.bar(
+        plot_data,
+        x="trend_mio",
+        y="spieler",
+        orientation="h",
+        text="trend_label",
+        color="relative_percent",
+        color_continuous_scale=color_scale,
+        hover_data={
+            "team": True,
+            "position": True,
+            "trend_value": ":+,.0f",
+            "trend_percent": ":+.2f",
+            "marktwert": ":,.0f",
+            "relative_percent": False,
+        },
+        labels={
+            "spieler": "Spieler",
+            "trend_mio": "Absolute Ver\u00e4nderung (Mio. \u20ac)",
+            "trend_value": "Absolute Ver\u00e4nderung (\u20ac)",
+            "trend_percent": "Relative Ver\u00e4nderung (%)",
+            "relative_percent": "Relative Ver\u00e4nderungsst\u00e4rke (%)",
+            "marktwert": "Aktueller Marktwert (\u20ac)",
+        },
+    )
+    fig.update_traces(textposition="outside", cliponaxis=False)
+    fig.update_layout(
+        height=max(360, 32 * len(plot_data) + 100),
+        title={"text": title, "x": 0.02},
+        margin={"l": 10, "r": 110, "t": 50, "b": 10},
+        showlegend=False,
+        yaxis={"title": None, "autorange": "reversed"},
+        xaxis_title="Absolute Ver\u00e4nderung (Mio. \u20ac)",
+        xaxis_zeroline=True,
+    )
+    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
+
+with st.container(border=True):
+    st.markdown("**Marktwertanstiege**")
+    market_movement_chart(
+        rise_data, "St\u00e4rkste Anstiege", ["#d9ead3", "#38761d"]
+    )
+with st.container(border=True):
+    st.markdown("**Marktwertabstiege**")
+    market_movement_chart(
+        fall_data, "St\u00e4rkste R\u00fcckg\u00e4nge", ["#f4cccc", "#990000"]
+    )
+st.caption(
+    f"Zeitraum: {trend_period}. Die Balkenl\u00e4nge zeigt die absolute Ver\u00e4nderung in Mio. \u20ac; die Farbintensit\u00e4t zeigt die relative Ver\u00e4nderungsst\u00e4rke in Prozent. Angezeigt werden jeweils die Top {player_limit} nach prozentualer Ver\u00e4nderung."
+)
+
 
 st.subheader("Punkte im Verhältnis zum Marktwert")
 view["value_ratio"] = view[metric_column] / view["marktwert_mio"].where(
