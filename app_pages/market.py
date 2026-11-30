@@ -11,8 +11,8 @@ st.caption(f"Zeitraum: {filters['period']}. Balkenl\u00e4nge und erste Zeile = a
 sort_option = st.segmented_control(
     "Sortieren nach",
     ["Relativ", "Absolut (\u20ac)"],
-    default="Relativ",
-    key="market_mover_sort",
+    default="Absolut (\u20ac)",
+    key="market_mover_sort_v2",
 )
 player_limit = st.slider("Spieler je Block", min_value=5, max_value=50, value=15, step=5, key="market_mover_limit")
 movers = scope.dropna(subset=["trend_value", "trend_percent"])

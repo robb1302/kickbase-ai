@@ -29,6 +29,12 @@ if lineup_path.exists() and unmatched_path.exists():
         st.success("Aktuell gibt es keine nicht gematchten Startspieler.")
     else:
         st.dataframe(unmatched, width="stretch", hide_index=True)
+    missing_maik = players.loc[
+        players["startelf"] & players["maik_score"].isna(), ["spieler", "team"]
+    ].rename(columns={"spieler": "Spieler", "team": "Verein"})
+    if not missing_maik.empty:
+        st.caption("Zugeordnet, aber ohne MAIK-Score:")
+        st.dataframe(missing_maik, width="stretch", hide_index=True)
 
 updates = load_update_status()
 if not updates.empty and {"step", "status"}.issubset(updates.columns):

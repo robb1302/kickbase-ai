@@ -258,8 +258,11 @@ def filtered_players(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, dict
     scope = df.copy()
     scope = scope[
         scope["marktwert_mio"].between(*market_range, inclusive="both")
-        & scope["maik_score"].between(*maik_range, inclusive="both")
-        & scope["durchschnitt_punkte"].between(*points_range, inclusive="both")
+        | scope["marktwert_mio"].isna()
+    ]
+    scope = scope[
+        (scope["maik_score"].between(*maik_range, inclusive="both") | scope["maik_score"].isna())
+        & (scope["durchschnitt_punkte"].between(*points_range, inclusive="both") | scope["durchschnitt_punkte"].isna())
     ]
     if search:
         scope = scope[scope["spieler"].astype("string").str.contains(search, case=False, na=False) | scope["team"].astype("string").str.contains(search, case=False, na=False)]
