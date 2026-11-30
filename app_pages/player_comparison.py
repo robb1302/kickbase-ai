@@ -271,7 +271,7 @@ else:
         raw_by_player = raw_table.set_index("Spieler")
         figure = go.Figure()
         chart_metric_labels = [
-            compact_axis_label(column, label, filters["period"], filters["unit"])
+            compact_axis_label(column, label, filters["period"])
             for label, column in metric_specs
         ]
         highlight_options = ["Keiner", *selected_players]
@@ -393,13 +393,13 @@ else:
                     "tickvals": [0, 25, 50, 75, 100],
                     "tickfont": {"size": 9},
                 },
-                "angularaxis": {"tickfont": {"size": 12}},
-                "domain": {"x": [0.05, 0.95], "y": [0.08, 1]},
+                "angularaxis": {"tickfont": {"size": 10}},
+                "domain": {"x": [0.08, 0.92], "y": [0.08, 1]},
             },
             showlegend=True,
             autosize=True,
             height=650,
-            margin={"l": 15, "r": 15, "t": 30, "b": 180},
+            margin={"l": 25, "r": 25, "t": 30, "b": 180},
             legend={
                 "orientation": "h",
                 "x": 0.5,

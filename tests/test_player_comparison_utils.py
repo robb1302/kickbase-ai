@@ -74,12 +74,12 @@ class NormalizeAxisTests(unittest.TestCase):
 class CompactAxisLabelTests(unittest.TestCase):
     def test_shortens_default_and_trend_axis_names(self):
         self.assertEqual(
-            compact_axis_label("durchschnitt_punkte", "Ø KB-Punkte", "24 Stunden", "Euro"),
+            compact_axis_label("durchschnitt_punkte", "Ø KB-Punkte", "24 Stunden"),
             "Ø KB",
         )
         self.assertEqual(
-            compact_axis_label("trend_measure", "Markttrend", "7 Tage", "Prozent"),
-            "Trend 7T (%)",
+            compact_axis_label("trend_measure", "Markttrend", "7 Tage"),
+            "Trend 7T",
         )
 
 

@@ -24,9 +24,9 @@ DEFAULT_AXIS_COLUMNS = [
 COMPACT_AXIS_LABELS = {
     "maik_score": "MAIK",
     "durchschnitt_punkte": "Ø KB",
-    "punkte": "KB gesamt",
-    "marktwert": "Marktwert",
-    "ki_trend": "KI-Tendenz",
+    "punkte": "KB ges.",
+    "marktwert": "MW",
+    "ki_trend": "KI",
     "marktwert_trend_24h": "Trend 24h",
     "marktwert_trend_7t": "Trend 7T",
     "marktwert_fair_value": "Fair Value",
@@ -127,12 +127,11 @@ def build_axis_specs(
 
 
 def compact_axis_label(
-    column: str, label: str, trend_period: str, trend_unit: str
+    column: str, label: str, trend_period: str
 ) -> str:
     if column == "trend_measure":
         period = "24h" if trend_period == "24 Stunden" else "7T"
-        unit = "%" if trend_unit == "Prozent" else "€"
-        return f"Trend {period} ({unit})"
+        return f"Trend {period}"
     return COMPACT_AXIS_LABELS.get(column, label)
 
 
