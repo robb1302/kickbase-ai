@@ -21,6 +21,30 @@ DEFAULT_AXIS_COLUMNS = [
     "trend_measure",
     "ki_trend",
 ]
+COMPACT_AXIS_LABELS = {
+    "maik_score": "MAIK",
+    "durchschnitt_punkte": "Ø KB",
+    "punkte": "KB gesamt",
+    "marktwert": "Marktwert",
+    "ki_trend": "KI-Tendenz",
+    "marktwert_trend_24h": "Trend 24h",
+    "marktwert_trend_7t": "Trend 7T",
+    "marktwert_fair_value": "Fair Value",
+    "startelf_quote": "Startelf %",
+    "einsaetze": "Einsätze",
+    "startelf_einsaetze": "Startelf-E.",
+    "durchschnitt_minuten": "Ø Min.",
+    "maik_score_change": "MAIK Δ",
+    "roh_punkte": "Rohpkt.",
+    "roh_durchschnitt": "Ø Rohpkt.",
+    "form_5": "Form (5)",
+    "median_punkte": "Median",
+    "punkte_pro_mio": "Pkt./Mio.",
+    "tore": "Tore",
+    "assists": "Assists",
+    "gelbe_karten": "Gelb",
+    "rote_karten": "Rot",
+}
 
 
 def normalize_axis(
@@ -100,6 +124,16 @@ def build_axis_specs(
         {**detail_columns, **AXIS_LABELS},
         {"status_code"},
     )
+
+
+def compact_axis_label(
+    column: str, label: str, trend_period: str, trend_unit: str
+) -> str:
+    if column == "trend_measure":
+        period = "24h" if trend_period == "24 Stunden" else "7T"
+        unit = "%" if trend_unit == "Prozent" else "€"
+        return f"Trend {period} ({unit})"
+    return COMPACT_AXIS_LABELS.get(column, label)
 
 
 def top_positive_risers(players: pd.DataFrame, limit: int = 5) -> list[str]:

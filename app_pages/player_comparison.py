@@ -18,6 +18,7 @@ from player_comparison_utils import (
     average_metric_values,
     build_axis_containers,
     build_axis_specs,
+    compact_axis_label,
     normalize_axis,
     resize_player_selection,
     top_positive_risers,
@@ -269,6 +270,10 @@ else:
         )
         raw_by_player = raw_table.set_index("Spieler")
         figure = go.Figure()
+        chart_metric_labels = [
+            compact_axis_label(column, label, filters["period"], filters["unit"])
+            for label, column in metric_specs
+        ]
         highlight_options = ["Keiner", *selected_players]
         if st.session_state.get(HIGHLIGHT_KEY, "Keiner") not in highlight_options:
             st.session_state[HIGHLIGHT_KEY] = "Keiner"
@@ -277,7 +282,9 @@ else:
             options=highlight_options,
             key=HIGHLIGHT_KEY,
         )
-        teams_by_player = selected.set_index("spieler")["team"].to_dict()
+        teams_by_player = (
+            selected.set_index("spieler")["team"].fillna("").astype(str).to_dict()
+        )
         colors = qualitative.Dark24
 
         for player_index, player in enumerate(selected_players):
@@ -291,13 +298,18 @@ else:
                 radar_values.append(
                     None if pd.isna(normalized_value) else float(normalized_value)
                 )
-                hover_values.append(raw_by_player.loc[player, metric_label])
+                hover_values.append(
+                    [
+                        metric_label,
+                        raw_by_player.loc[player, metric_label],
+                        teams_by_player[player],
+                    ]
+                )
 
             figure.add_trace(
                 go.Scatterpolar(
                     r=radar_values + radar_values[:1],
-                    theta=[label for label, _ in metric_specs]
-                    + [metric_specs[0][0]],
+                    theta=chart_metric_labels + chart_metric_labels[:1],
                     customdata=hover_values + hover_values[:1],
                     mode="lines+markers",
                     fill="toself",
@@ -312,50 +324,14 @@ else:
                         "size": 10 if is_highlighted else 6,
                     },
                     legendgroup=player,
-                    name=f"{player} · {teams_by_player[player]}",
+                    name=player,
                     hovertemplate=(
-                        "%{theta}: %{customdata}<br>"
-                        "Vergleichsskala: %{r:.0f}/100<extra>%{fullData.name}</extra>"
+                        "%{customdata[0]}: %{customdata[1]}<br>"
+                        "Vergleichsskala: %{r:.0f}/100"
+                        "<extra>%{fullData.name} · %{customdata[2]}</extra>"
                     ),
                 )
             )
-            valid_points = [
-                (index, value)
-                for index, value in enumerate(radar_values)
-                if value is not None
-            ]
-            if valid_points:
-                strongest_axis, highest_value = max(
-                    valid_points, key=lambda item: item[1]
-                )
-                label_radius = min(
-                    117,
-                    highest_value + 5 + player_index * 1.3,
-                )
-                text_positions = [
-                    "top center",
-                    "bottom center",
-                    "middle right",
-                    "middle left",
-                ]
-                figure.add_trace(
-                    go.Scatterpolar(
-                        r=[label_radius],
-                        theta=[metric_specs[strongest_axis][0]],
-                        text=[player],
-                        mode="text",
-                        textposition=text_positions[
-                            player_index % len(text_positions)
-                        ],
-                        textfont={
-                            "color": color,
-                            "size": 14 if is_highlighted else 11,
-                        },
-                        showlegend=False,
-                        hoverinfo="skip",
-                        legendgroup=player,
-                    )
-                )
 
         if show_average:
             average_radar_values = []
@@ -369,16 +345,23 @@ else:
                     None if pd.isna(normalized_value) else float(normalized_value)
                 )
                 average_hover_values.append(
-                    format_raw_value(
-                        average_values[column], column, filters["unit"]
-                    )
+                    [
+                        metric_label,
+                        format_raw_value(
+                            average_values[column], column, filters["unit"]
+                        ),
+                        (
+                            "Gesamtbestand"
+                            if st.session_state[SCALE_MODE_KEY] == GLOBAL_SCALE_MODE
+                            else "Auswahl"
+                        ),
+                    ]
                 )
 
             figure.add_trace(
                 go.Scatterpolar(
                     r=average_radar_values + average_radar_values[:1],
-                    theta=[label for label, _ in metric_specs]
-                    + [metric_specs[0][0]],
+                    theta=chart_metric_labels + chart_metric_labels[:1],
                     customdata=average_hover_values + average_hover_values[:1],
                     mode="lines+markers",
                     fill="none",
@@ -389,10 +372,15 @@ else:
                         "size": 8,
                         "symbol": "diamond",
                     },
-                    name=average_label,
+                    name=(
+                        "Ø Gesamt"
+                        if st.session_state[SCALE_MODE_KEY] == GLOBAL_SCALE_MODE
+                        else "Ø Auswahl"
+                    ),
                     hovertemplate=(
-                        "%{theta}: %{customdata}<br>"
-                        "Vergleichsskala: %{r:.0f}/100<extra>%{fullData.name}</extra>"
+                        "%{customdata[0]}: %{customdata[1]}<br>"
+                        "Vergleichsskala: %{r:.0f}/100"
+                        "<extra>%{fullData.name} · %{customdata[2]}</extra>"
                     ),
                 )
             )
@@ -403,22 +391,29 @@ else:
                     "visible": True,
                     "range": [0, 120],
                     "tickvals": [0, 25, 50, 75, 100],
+                    "tickfont": {"size": 9},
                 },
-                "domain": {"x": [0, 0.72]},
+                "angularaxis": {"tickfont": {"size": 12}},
+                "domain": {"x": [0.05, 0.95], "y": [0.08, 1]},
             },
             showlegend=True,
-            height=560,
-            margin={"l": 35, "r": 180, "t": 35, "b": 35},
+            autosize=True,
+            height=650,
+            margin={"l": 15, "r": 15, "t": 30, "b": 180},
             legend={
-                "title": {"text": "Spieler · Verein"},
-                "orientation": "v",
-                "x": 1.02,
-                "y": 1,
-                "xanchor": "left",
+                "orientation": "h",
+                "x": 0.5,
+                "y": -0.2,
+                "xanchor": "center",
                 "yanchor": "top",
+                "font": {"size": 11},
             },
         )
-        st.plotly_chart(figure, width="stretch", config={"displayModeBar": False})
+        st.plotly_chart(
+            figure,
+            width="stretch",
+            config={"displayModeBar": False, "responsive": True},
+        )
 
     st.subheader("Originalwerte")
     st.dataframe(raw_table, width="stretch", hide_index=True)

@@ -8,6 +8,7 @@ from player_comparison_utils import (
     build_axis_specs,
     build_axis_containers,
     build_numeric_axis_specs,
+    compact_axis_label,
     normalize_axis,
     resize_player_selection,
     top_positive_risers,
@@ -68,6 +69,18 @@ class NormalizeAxisTests(unittest.TestCase):
         result = normalize_axis(pd.Series([7, 7]))
 
         self.assertEqual(result.tolist(), [50, 50])
+
+
+class CompactAxisLabelTests(unittest.TestCase):
+    def test_shortens_default_and_trend_axis_names(self):
+        self.assertEqual(
+            compact_axis_label("durchschnitt_punkte", "Ø KB-Punkte", "24 Stunden", "Euro"),
+            "Ø KB",
+        )
+        self.assertEqual(
+            compact_axis_label("trend_measure", "Markttrend", "7 Tage", "Prozent"),
+            "Trend 7T (%)",
+        )
 
 
 class TopPositiveRisersTests(unittest.TestCase):
