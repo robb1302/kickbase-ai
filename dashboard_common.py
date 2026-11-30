@@ -64,6 +64,7 @@ STATUS_LABELS = {
     128: "Nicht in der Liga",
     256: "Abwesend",
 }
+ABSENCE_STATUS_CODES = frozenset(STATUS_LABELS) - {0}
 
 
 def decode_status(value: object) -> str:
@@ -73,6 +74,10 @@ def decode_status(value: object) -> str:
     except (TypeError, ValueError, OverflowError):
         return "Unbekannt"
     return STATUS_LABELS.get(code, "Unbekannt")
+
+
+def known_absences(players: pd.DataFrame) -> pd.DataFrame:
+    return players[players["status_code"].isin(ABSENCE_STATUS_CODES)]
 
 
 @st.cache_data(ttl=60)
@@ -215,7 +220,7 @@ def player_table(
         "KB gesamt": st.column_config.NumberColumn(format="%.0f"),
         trend_label: st.column_config.NumberColumn(format=trend_format),
         "Score/Mio. \u20ac": st.column_config.NumberColumn(format="%.1f"),
-        "LigaInsider": st.column_config.LinkColumn(display_text="Open"),
+        "LigaInsider": st.column_config.LinkColumn(display_text="Profil"),
     }
     st.dataframe(
         visible,
@@ -224,6 +229,25 @@ def player_table(
         hide_index=True,
         column_config=config,
     )
+
+
+def add_market_trend(
+    df: pd.DataFrame, trend_period: str, trend_unit: str
+) -> pd.DataFrame:
+    trend_column = (
+        "marktwert_trend_24h" if trend_period == "24 Stunden" else "marktwert_trend_7t"
+    )
+    result = df.copy()
+    result["trend_value"] = result[trend_column]
+    previous_market_value = result["marktwert"] - result["trend_value"]
+    result["trend_percent"] = (
+        result["trend_value"]
+        / previous_market_value.where(previous_market_value > 0)
+        * 100
+    )
+    measure_column = "trend_value" if trend_unit == "Euro" else "trend_percent"
+    result["trend_measure"] = result[measure_column]
+    return result
 
 
 def filtered_players(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
@@ -275,12 +299,7 @@ def filtered_players(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, dict
     if only_startelf or only_alternatives:
         scope = scope[(only_startelf & scope["startelf"]) | (only_alternatives & scope["alternative"])]
 
-    trend_column = "marktwert_trend_24h" if trend_period == "24 Stunden" else "marktwert_trend_7t"
-    scope["trend_value"] = scope[trend_column]
-    previous_market_value = scope["marktwert"] - scope["trend_value"]
-    scope["trend_percent"] = scope["trend_value"] / previous_market_value.where(previous_market_value > 0) * 100
-    trend_measure_column = "trend_value" if trend_unit == "Euro" else "trend_percent"
-    scope["trend_measure"] = scope[trend_measure_column]
+    scope = add_market_trend(scope, trend_period, trend_unit)
     view = scope.dropna(subset=["trend_measure"]).copy()
     if trend_direction == "Anstieg":
         view = view[view["trend_measure"] > 0]

@@ -2,5 +2,6 @@ streamlit
 pandas
 requests
 plotly
+streamlit-sortables
 beautifulsoup4
 playwright
