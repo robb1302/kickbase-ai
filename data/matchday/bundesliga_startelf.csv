@@ -1,8 +1,8 @@
 ﻿verein;position;spieler;slug;spieler_ID;profil_URL
 Bayern München;1;Sven Ulreich;sven-ulreich;205;https://www.ligainsider.de/sven-ulreich_205/
-Bayern München;2;Josip Stanisic;josip-stanisic;20102;https://www.ligainsider.de/josip-stanisic_20102/
-Bayern München;3;Dayot Upamecano;dayot-upamecano;11541;https://www.ligainsider.de/dayot-upamecano_11541/
-Bayern München;4;Minjae Kim;minjae-kim;27022;https://www.ligainsider.de/minjae-kim_27022/
+Bayern München;2;Sacha Boey;sacha-boey;23034;https://www.ligainsider.de/sacha-boey_23034/
+Bayern München;3;Minjae Kim;minjae-kim;27022;https://www.ligainsider.de/minjae-kim_27022/
+Bayern München;4;Jonathan Tah;jonathan-tah;2385;https://www.ligainsider.de/jonathan-tah_2385/
 Bayern München;5;Nathaniel Brown;nathaniel-brown;35857;https://www.ligainsider.de/nathaniel-brown_35857/
 Bayern München;6;Aleksandar Pavlovic;aleksandar-pavlovic;35918;https://www.ligainsider.de/aleksandar-pavlovic_35918/
 Bayern München;7;Lennart Karl;lennart-karl;38411;https://www.ligainsider.de/lennart-karl_38411/
@@ -27,7 +27,7 @@ RB Leipzig;3;Willi Orban;willi-orban;1667;https://www.ligainsider.de/willi-orban
 RB Leipzig;4;Castello Lukeba;castello-lukeba;27079;https://www.ligainsider.de/castello-lukeba_27079/
 RB Leipzig;5;David Raum;david-raum;12557;https://www.ligainsider.de/david-raum_12557/
 RB Leipzig;6;Neil El Aynaoui;neil-el-aynaoui;36433;https://www.ligainsider.de/neil-el-aynaoui_36433/
-RB Leipzig;7;Christoph Baumgartner;christoph-baumgartner;18640;https://www.ligainsider.de/christoph-baumgartner_18640/
+RB Leipzig;7;Christopher Nkunku;christopher-nkunku;12446;https://www.ligainsider.de/christopher-nkunku_12446/
 RB Leipzig;8;Ezechiel Banzuzi;ezechiel-banzuzi;38383;https://www.ligainsider.de/ezechiel-banzuzi_38383/
 RB Leipzig;9;Brajan Gruda;brajan-gruda;35733;https://www.ligainsider.de/brajan-gruda_35733/
 RB Leipzig;10;Romulo Cardoso;romulo-cardoso;38565;https://www.ligainsider.de/romulo-cardoso_38565/
@@ -42,17 +42,17 @@ Bayer Leverkusen;7;Ibrahim Maza;ibrahim-maza;35905;https://www.ligainsider.de/ib
 Bayer Leverkusen;8;Aleix Garcia;aleix-garcia;7138;https://www.ligainsider.de/aleix-garcia_7138/
 Bayer Leverkusen;9;Moussa Diaby;moussa-diaby;20616;https://www.ligainsider.de/moussa-diaby_20616/
 Bayer Leverkusen;10;Christian Kofane;christian-kofane;38550;https://www.ligainsider.de/christian-kofane_38550/
-Bayer Leverkusen;11;Afonso Moreira;afonso-moreira;36841;https://www.ligainsider.de/afonso-moreira_36841/
+Bayer Leverkusen;11;Nathan Tella;nathan-tella;36300;https://www.ligainsider.de/nathan-tella_36300/
 VfB Stuttgart;1;Dennis Seimen;dennis-seimen;35226;https://www.ligainsider.de/dennis-seimen_35226/
-VfB Stuttgart;2;Luca Jaquez;luca-jaquez;38305;https://www.ligainsider.de/luca-jaquez_38305/
-VfB Stuttgart;3;Julian Chabot;julian-chabot;12583;https://www.ligainsider.de/julian-chabot_12583/
+VfB Stuttgart;2;Josha Vagnoman;josha-vagnoman;18427;https://www.ligainsider.de/josha-vagnoman_18427/
+VfB Stuttgart;3;Luca Jaquez;luca-jaquez;38305;https://www.ligainsider.de/luca-jaquez_38305/
 VfB Stuttgart;4;Ramon Hendriks;ramon-hendriks;23957;https://www.ligainsider.de/ramon-hendriks_23957/
-VfB Stuttgart;5;Jamie Leweling;jamie-leweling;21336;https://www.ligainsider.de/jamie-leweling_21336/
-VfB Stuttgart;6;Atakan Karazor;atakan-karazor;10442;https://www.ligainsider.de/atakan-karazor_10442/
-VfB Stuttgart;7;Grischa Proemel;grischa-proemel;5816;https://www.ligainsider.de/grischa-proemel_5816/
-VfB Stuttgart;8;Maximilian Mittelstaedt;maximilian-mittelstaedt;6206;https://www.ligainsider.de/maximilian-mittelstaedt_6206/
-VfB Stuttgart;9;Deniz Undav;deniz-undav;19154;https://www.ligainsider.de/deniz-undav_19154/
-VfB Stuttgart;10;Ermedin Demirovic;ermedin-demirovic;24166;https://www.ligainsider.de/ermedin-demirovic_24166/
+VfB Stuttgart;5;Maximilian Mittelstaedt;maximilian-mittelstaedt;6206;https://www.ligainsider.de/maximilian-mittelstaedt_6206/
+VfB Stuttgart;6;Grischa Proemel;grischa-proemel;5816;https://www.ligainsider.de/grischa-proemel_5816/
+VfB Stuttgart;7;Bilal El Khannouss;bilal-el-khannouss;37086;https://www.ligainsider.de/bilal-el-khannouss_37086/
+VfB Stuttgart;8;Angelo Stiller;angelo-stiller;20766;https://www.ligainsider.de/angelo-stiller_20766/
+VfB Stuttgart;9;Jamie Leweling;jamie-leweling;21336;https://www.ligainsider.de/jamie-leweling_21336/
+VfB Stuttgart;10;Deniz Undav;deniz-undav;19154;https://www.ligainsider.de/deniz-undav_19154/
 VfB Stuttgart;11;Chris Fuehrich;chris-fuehrich;18542;https://www.ligainsider.de/chris-fuehrich_18542/
 TSG Hoffenheim;1;Oliver Baumann;oliver-baumann;567;https://www.ligainsider.de/oliver-baumann_567/
 TSG Hoffenheim;2;Natnael Abraha;natnael-abraha;38435;https://www.ligainsider.de/natnael-abraha_38435/
@@ -90,7 +90,7 @@ Gladbach;11;Wael Mohya;wael-mohya;38636;https://www.ligainsider.de/wael-mohya_38
 1. FC Köln;1;Marvin Schwaebe;marvin-schwaebe;2626;https://www.ligainsider.de/marvin-schwaebe_2626/
 1. FC Köln;2;Joel Schmied;joel-schmied;38328;https://www.ligainsider.de/joel-schmied_38328/
 1. FC Köln;3;Jahmai Simpson Pusey;jahmai-simpson-pusey;38128;https://www.ligainsider.de/jahmai-simpson-pusey_38128/
-1. FC Köln;4;Tom Krauss;tom-krauss;20244;https://www.ligainsider.de/tom-krauss_20244/
+1. FC Köln;4;Luka Lochoshvili;luka-lochoshvili;23949;https://www.ligainsider.de/luka-lochoshvili_23949/
 1. FC Köln;5;Sebastian Sebulonsen;sebastian-sebulonsen;38632;https://www.ligainsider.de/sebastian-sebulonsen_38632/
 1. FC Köln;6;Linton Maina;linton-maina;18217;https://www.ligainsider.de/linton-maina_18217/
 1. FC Köln;7;Paul Okon Engstler;paul-okon-engstler;38936;https://www.ligainsider.de/paul-okon-engstler_38936/
@@ -136,10 +136,10 @@ Eintracht Frankfurt;2;Ansgar Knauff;ansgar-knauff;24398;https://www.ligainsider.
 Eintracht Frankfurt;3;Robin Koch;robin-koch;12490;https://www.ligainsider.de/robin-koch_12490/
 Eintracht Frankfurt;4;Lilian Brassier;lilian-brassier;24489;https://www.ligainsider.de/lilian-brassier_24489/
 Eintracht Frankfurt;5;Elias Baum;elias-baum;35727;https://www.ligainsider.de/elias-baum_35727/
-Eintracht Frankfurt;6;Ritsu Doan;ritsu-doan;22974;https://www.ligainsider.de/ritsu-doan_22974/
+Eintracht Frankfurt;6;Fares Chaibi;fares-chaibi;35910;https://www.ligainsider.de/fares-chaibi_35910/
 Eintracht Frankfurt;7;Raphael Onyedika;raphael-onyedika;26786;https://www.ligainsider.de/raphael-onyedika_26786/
 Eintracht Frankfurt;8;Mario Goetze;mario-goetze;501;https://www.ligainsider.de/mario-goetze_501/
-Eintracht Frankfurt;9;Fares Chaibi;fares-chaibi;35910;https://www.ligainsider.de/fares-chaibi_35910/
+Eintracht Frankfurt;9;Can Uzun;can-uzun;35949;https://www.ligainsider.de/can-uzun_35949/
 Eintracht Frankfurt;10;Younes Ebnoutalib;younes-ebnoutalib;38489;https://www.ligainsider.de/younes-ebnoutalib_38489/
 Eintracht Frankfurt;11;Jonathan Burkardt;jonathan-burkardt;19272;https://www.ligainsider.de/jonathan-burkardt_19272/
 Hamburger SV;1;Daniel Heuer Fernandes;daniel-heuer-fernandes;6379;https://www.ligainsider.de/daniel-heuer-fernandes_6379/
