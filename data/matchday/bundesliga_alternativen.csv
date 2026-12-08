@@ -1,73 +1,54 @@
 ﻿ligainsider_id;spieler;alternative_fuer_id;quelle
-2594;Waldschmidt;38632;1_fc_köln.html
-20244;Krauß;21998;1_fc_köln.html
-38547;M. El Mala;38936;1_fc_köln.html
-18217;Maina;38448;1_fc_köln.html
-23720;Ache;19202;1_fc_köln.html
+613;Zieler;2626;1_fc_köln.html
+23949;Lochoshvili;35249;1_fc_köln.html
+19202;Bülter;38448;1_fc_köln.html
+23720;Ache;38448;1_fc_köln.html
 35433;Doué;35823;bayer_leverkusen.html
-2362;Hofmann;24219;bayer_leverkusen.html
-38674;Fernández;23862;bayer_leverkusen.html
-7794;Schick;38550;bayer_leverkusen.html
-36300;Tella;36841;bayer_leverkusen.html
-22566;Luis Díaz;38411;bayern_münchen.html
-38779;Ndiaye;37170;bayern_münchen.html
-26128;Ito;35857;bayern_münchen.html
-38581;Maluze;12490;eintracht_frankfurt.html
-38531;Iličević;35910;eintracht_frankfurt.html
-36931;Aséko;501;eintracht_frankfurt.html
-38710;Amaimouni;38489;eintracht_frankfurt.html
-38920;Pimpong;19272;eintracht_frankfurt.html
-38168;Schnitzer;12771;fc_augsburg.html
-37667;Seol;37221;fc_augsburg.html
-38810;Uchenna;26138;fc_augsburg.html
+36300;Tella;20616;bayer_leverkusen.html
+23862;Tillman;36841;bayer_leverkusen.html
+205;Ulreich;26101;bayern_münchen.html
+27022;Minjae;11541;bayern_münchen.html
+37180;Veerman;25090;borussia_dortmund.html
+2020;Sabitzer;26083;borussia_dortmund.html
+7791;Bensebaini;20804;borussia_dortmund.html
+38304;Svensson;20804;borussia_dortmund.html
+501;M. Götze;36931;eintracht_frankfurt.html
+1851;Gouweleeuw;22010;fc_augsburg.html
+38168;Schnitzer;22010;fc_augsburg.html
 1512;Gregoritsch;27435;fc_augsburg.html
-27169;Kömür;20630;fc_augsburg.html
-37275;Gantenbein;38876;fc_schalke.html
-12138;Hee Chan;16217;fc_schalke.html
-24620;Adamu;16217;fc_schalke.html
-37438;Lidberg;23700;gladbach.html
+27354;Ibrahimović;20630;fc_augsburg.html
+12138;Hee Chan;22176;fc_schalke.html
+38876;Tanaka;22176;fc_schalke.html
+14139;Hack;23248;gladbach.html
 37888;Bolin;23248;gladbach.html
-6321;Kleindienst;36130;gladbach.html
-26628;Capaldo;38495;hamburger_sv.html
+13968;Kühn;23248;gladbach.html
+6513;Torunarigha;18822;hamburger_sv.html
 39019;Moffi;16774;hamburger_sv.html
-6513;Torunarigha;24438;hamburger_sv.html
-2723;Mwene;1938;mainz_05.html
-15833;Maloney;36958;mainz_05.html
-21202;Lee;5815;mainz_05.html
+521;Bell;12798;mainz_05.html
+1938;Widmer;2723;mainz_05.html
 20640;Becker;23911;mainz_05.html
-24960;Hollerbach;7480;mainz_05.html
-27079;Castello Jr.;38844;rb_leipzig.html
+15835;Baku;5680;rb_leipzig.html
+24546;Reitz;12446;rb_leipzig.html
 18640;Baumgartner;12446;rb_leipzig.html
-36433;El Aynaoui;24619;rb_leipzig.html
-35733;Gruda;37867;rb_leipzig.html
-37124;Nusa;36962;rb_leipzig.html
-1935;Kübler;20344;sc_freiburg.html
-38872;Yamamoto;20278;sc_freiburg.html
-37208;Yilmaz;38409;sc_freiburg.html
-38267;Gotō;25780;sc_freiburg.html
-6593;Höler;2361;sc_freiburg.html
-38856;Mohr;7463;sc_paderborn.html
-36121;Philippe;38885;sc_paderborn.html
-27568;Ulrich;37563;sc_paderborn.html
-15810;Tigges;27339;sc_paderborn.html
-19164;Batista Meier;37353;sc_paderborn.html
-26346;Sirch;5825;sv_elversberg.html
+6593;Höler;14520;sc_freiburg.html
+38409;Irié;2361;sc_freiburg.html
+36702;ter Horst;10508;sc_paderborn.html
+38855;Sticker;12780;sc_paderborn.html
+37353;Zeitler;15810;sc_paderborn.html
+26231;Vidović;15810;sc_paderborn.html
+27568;Ulrich;15810;sc_paderborn.html
+5825;Gyamerah;26346;sv_elversberg.html
 36255;Krattenmacher;38111;sv_elversberg.html
-37065;Lenz;11324;tsg_hoffenheim.html
-38435;Abraha;26236;tsg_hoffenheim.html
+37794;Rots;11324;tsg_hoffenheim.html
 27420;Conté;2439;tsg_hoffenheim.html
-23854;Lemperle;24095;tsg_hoffenheim.html
-5713;Trimmel;3616;union_berlin.html
-36339;Imeri;27369;union_berlin.html
-36114;Burcu;14145;union_berlin.html
+24095;Hložek;2439;tsg_hoffenheim.html
 11325;Burke;24183;union_berlin.html
-36465;Ljubičić;37532;union_berlin.html
-10442;Karazor;5816;vfb_stuttgart.html
-13737;Nartey;20766;vfb_stuttgart.html
-18427;Vagnoman;37086;vfb_stuttgart.html
-37516;Al-Dakhil;24166;vfb_stuttgart.html
-18071;Itten;36310;werder_bremen.html
-35359;Lynen;38831;werder_bremen.html
-38501;Stalmach;25841;werder_bremen.html
-38929;Erevbenagie;22008;werder_bremen.html
-26702;Grüll;1720;werder_bremen.html
+37516;Al-Dakhil;23957;vfb_stuttgart.html
+36816;Jeltsch;6206;vfb_stuttgart.html
+12683;Zagadou;6206;vfb_stuttgart.html
+18427;Vagnoman;21336;vfb_stuttgart.html
+13737;Nartey;21336;vfb_stuttgart.html
+5816;Prömel;10442;vfb_stuttgart.html
+24512;Tiago Tomás;37086;vfb_stuttgart.html
+26158;Pejčinović;24166;vfb_stuttgart.html
+37129;Schmetgens;35904;werder_bremen.html
