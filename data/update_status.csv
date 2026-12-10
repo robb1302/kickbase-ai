@@ -1,20 +1,20 @@
 step;status;updated_at
-Update;running;2026-12-09T17:09:45Z
-Download Kickbase player data;pending;2026-12-09T17:09:45Z
-Download MAIK scores;pending;2026-12-09T17:09:45Z
-Download LigaInsider player links;pending;2026-12-09T17:09:45Z
-Download LigaInsider matchday lineups;pending;2026-12-09T17:09:45Z
-Parse LigaInsider alternatives;pending;2026-12-09T17:09:45Z
-Merge player data;pending;2026-12-09T17:09:45Z
-Update starting lineup flags;pending;2026-12-09T17:09:45Z
-Upgrade pip;success;2026-12-09T17:09:49Z
-Install Python dependencies;success;2026-12-09T17:10:06Z
-Install Playwright Chromium and Linux dependencies;success;2026-12-09T17:10:23Z
-Download Kickbase player data;success;2026-12-09T17:10:25Z
-Download MAIK scores;success;2026-12-09T17:10:37Z
-Download LigaInsider player links;success;2026-12-09T17:10:50Z
-Download LigaInsider matchday lineups;success;2026-12-09T17:12:49Z
-Parse LigaInsider alternatives;success;2026-12-09T17:12:52Z
-Merge player data;success;2026-12-09T17:12:52Z
-Update starting lineup flags;success;2026-12-09T17:12:53Z
-Update;complete;2026-12-09T17:12:53Z
+Update;running;2026-12-10T21:36:15Z
+Download Kickbase player data;pending;2026-12-10T21:36:15Z
+Download MAIK scores;pending;2026-12-10T21:36:15Z
+Download LigaInsider player links;pending;2026-12-10T21:36:15Z
+Download LigaInsider matchday lineups;pending;2026-12-10T21:36:15Z
+Parse LigaInsider alternatives;pending;2026-12-10T21:36:15Z
+Merge player data;pending;2026-12-10T21:36:15Z
+Update starting lineup flags;pending;2026-12-10T21:36:15Z
+Upgrade pip;success;2026-12-10T21:36:19Z
+Install Python dependencies;success;2026-12-10T21:36:33Z
+Install Playwright Chromium and Linux dependencies;success;2026-12-10T21:36:48Z
+Download Kickbase player data;success;2026-12-10T21:36:50Z
+Download MAIK scores;success;2026-12-10T21:37:00Z
+Download LigaInsider player links;success;2026-12-10T21:37:05Z
+Download LigaInsider matchday lineups;success;2026-12-10T21:39:03Z
+Parse LigaInsider alternatives;success;2026-12-10T21:39:05Z
+Merge player data;success;2026-12-10T21:39:05Z
+Update starting lineup flags;success;2026-12-10T21:39:06Z
+Update;complete;2026-12-10T21:39:06Z
