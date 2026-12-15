@@ -61,6 +61,55 @@ def _alias_match_count(
     return sum((source_key, normalize(name)) in aliases for name in names)
 
 
+def preserve_previous_ligainsider_data(
+    players: pd.DataFrame,
+    previous: pd.DataFrame,
+    aliases_file: str | Path = ALIASES_FILE,
+) -> pd.DataFrame:
+    """Keep the last known LigaInsider profile data when a refresh fails."""
+    result = players.copy()
+    if previous.empty or not {"spieler", "url"}.issubset(previous.columns):
+        return result
+
+    previous = previous.copy()
+    previous["url"] = previous["url"].astype("string").str.strip()
+    previous = previous.loc[
+        previous["url"].str.startswith("https://www.ligainsider.de/", na=False)
+    ].copy()
+    if previous.empty:
+        return result
+
+    aliases = load_player_aliases(aliases_file)
+    result["_key"] = result["spieler"].map(
+        lambda name: player_key(name, "kickbase", aliases)
+    )
+    previous["_key"] = previous["spieler"].map(
+        lambda name: player_key(name, "kickbase", aliases)
+    )
+    previous = previous.drop_duplicates("_key").set_index("_key")
+
+    for column in ("ligainsider_id", "url", "verein", "verein_id"):
+        if column not in previous:
+            continue
+        recovered = result["_key"].map(previous[column])
+        if column == "url":
+            current = (
+                result[column].astype("string").str.strip()
+                if column in result
+                else pd.Series(pd.NA, index=result.index, dtype="string")
+            )
+            has_valid_url = current.str.startswith(
+                "https://www.ligainsider.de/", na=False
+            )
+            result[column] = current.where(has_valid_url, recovered)
+        elif column in result:
+            result[column] = result[column].where(result[column].notna(), recovered)
+        else:
+            result[column] = recovered
+
+    return result.drop(columns="_key")
+
+
 def merge_player_csvs(
     base_file: str | Path,
     merge_file: str | Path,
@@ -195,20 +244,49 @@ def main() -> None:
         merged_file.parent.mkdir(parents=True, exist_ok=True)
         base.to_csv(merged_file, sep=";", index=False, encoding="utf-8-sig")
 
+    candidate_file = player_file.with_suffix(player_file.suffix + ".tmp")
     try:
         if not ligainsider_file.exists():
             raise FileNotFoundError(f"LigaInsider-Datei fehlt: {ligainsider_file}")
-        merge_player_csvs(
+        merged_players = merge_player_csvs(
             base_file=merged_file,
             merge_file=ligainsider_file,
-            output_file=player_file,
+            output_file=candidate_file,
             base_source="kickbase",
             merge_source="ligainsider",
         )
+        valid_urls = (
+            merged_players["url"]
+            .astype("string")
+            .str.startswith("https://www.ligainsider.de/", na=False)
+            .sum()
+            if "url" in merged_players
+            else 0
+        )
+        if valid_urls == 0:
+            raise RuntimeError("LigaInsider-Merge hat keine gültigen Profil-URLs erzeugt.")
+        candidate_file.replace(player_file)
     except Exception as error:
         failures.append(f"LigaInsider: {error}")
         print(f"WARNUNG: LigaInsider-Merge fehlgeschlagen; Kickbase-Daten werden trotzdem ausgegeben: {error}", flush=True)
+        if candidate_file.exists():
+            candidate_file.unlink()
         base = pd.read_csv(merged_file, sep=";", encoding="utf-8-sig")
+        if player_file.exists():
+            previous = pd.read_csv(
+                player_file,
+                sep=";",
+                encoding="utf-8-sig",
+                dtype={"ligainsider_id": "string"},
+            )
+            base = preserve_previous_ligainsider_data(base, previous)
+            valid_urls = base["url"].astype("string").str.startswith(
+                "https://www.ligainsider.de/", na=False
+            ).sum()
+            print(
+                f"      Vorhandene LigaInsider-URLs übernommen: {valid_urls:,}",
+                flush=True,
+            )
         for column in ("ligainsider_id", "url", "verein", "verein_id"):
             if column not in base:
                 base[column] = pd.NA
