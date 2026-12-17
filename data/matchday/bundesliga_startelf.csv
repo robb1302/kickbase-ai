@@ -1,15 +1,15 @@
 ﻿verein;position;spieler;slug;spieler_ID;profil_URL
 Bayern München;1;Jonas Urbig;jonas-urbig;26101;https://www.ligainsider.de/jonas-urbig_26101/
-Bayern München;2;Josip Stanisic;josip-stanisic;20102;https://www.ligainsider.de/josip-stanisic_20102/
+Bayern München;2;Sacha Boey;sacha-boey;23034;https://www.ligainsider.de/sacha-boey_23034/
 Bayern München;3;Dayot Upamecano;dayot-upamecano;11541;https://www.ligainsider.de/dayot-upamecano_11541/
 Bayern München;4;Minjae Kim;minjae-kim;27022;https://www.ligainsider.de/minjae-kim_27022/
-Bayern München;5;Alphonso Davies;alphonso-davies;20098;https://www.ligainsider.de/alphonso-davies_20098/
+Bayern München;5;Josip Stanisic;josip-stanisic;20102;https://www.ligainsider.de/josip-stanisic_20102/
 Bayern München;6;Aleksandar Pavlovic;aleksandar-pavlovic;35918;https://www.ligainsider.de/aleksandar-pavlovic_35918/
 Bayern München;7;Nathaniel Brown;nathaniel-brown;35857;https://www.ligainsider.de/nathaniel-brown_35857/
 Bayern München;8;Tom Bischof;tom-bischof;26133;https://www.ligainsider.de/tom-bischof_26133/
 Bayern München;9;Michael Olise;michael-olise;37170;https://www.ligainsider.de/michael-olise_37170/
-Bayern München;10;Lennart Karl;lennart-karl;38411;https://www.ligainsider.de/lennart-karl_38411/
-Bayern München;11;Luis Diaz;luis-diaz;22566;https://www.ligainsider.de/luis-diaz_22566/
+Bayern München;10;Luis Diaz;luis-diaz;22566;https://www.ligainsider.de/luis-diaz_22566/
+Bayern München;11;Alphonso Davies;alphonso-davies;20098;https://www.ligainsider.de/alphonso-davies_20098/
 Borussia Dortmund;1;Alexander Meyer;alexander-meyer;14604;https://www.ligainsider.de/alexander-meyer_14604/
 Borussia Dortmund;2;Joane Gadou;joane-gadou;37021;https://www.ligainsider.de/joane-gadou_37021/
 Borussia Dortmund;3;Waldemar Anton;waldemar-anton;5837;https://www.ligainsider.de/waldemar-anton_5837/
@@ -24,7 +24,7 @@ Borussia Dortmund;11;Serhou Guirassy;serhou-guirassy;10454;https://www.ligainsid
 RB Leipzig;1;Maarten Vandevoordt;maarten-vandevoordt;21774;https://www.ligainsider.de/maarten-vandevoordt_21774/
 RB Leipzig;2;Ridle Baku;ridle-baku;15835;https://www.ligainsider.de/ridle-baku_15835/
 RB Leipzig;3;Willi Orban;willi-orban;1667;https://www.ligainsider.de/willi-orban_1667/
-RB Leipzig;4;Maxime Esteve;maxime-esteve;38844;https://www.ligainsider.de/maxime-esteve_38844/
+RB Leipzig;4;Castello Lukeba;castello-lukeba;27079;https://www.ligainsider.de/castello-lukeba_27079/
 RB Leipzig;5;David Raum;david-raum;12557;https://www.ligainsider.de/david-raum_12557/
 RB Leipzig;6;Rocco Reitz;rocco-reitz;24546;https://www.ligainsider.de/rocco-reitz_24546/
 RB Leipzig;7;Neil El Aynaoui;neil-el-aynaoui;36433;https://www.ligainsider.de/neil-el-aynaoui_36433/
@@ -78,7 +78,7 @@ Mainz 05;10;Ransford Koenigsdoerffer;ransford-koenigsdoerffer;23911;https://www.
 Mainz 05;11;Phillip Tietz;phillip-tietz;7480;https://www.ligainsider.de/phillip-tietz_7480/
 Gladbach;1;Daniel Batz;daniel-batz;499;https://www.ligainsider.de/daniel-batz_499/
 Gladbach;2;Kevin Diks;kevin-diks;11591;https://www.ligainsider.de/kevin-diks_11591/
-Gladbach;3;Philipp Sander;philipp-sander;18612;https://www.ligainsider.de/philipp-sander_18612/
+Gladbach;3;Ko Itakura;ko-itakura;27204;https://www.ligainsider.de/ko-itakura_27204/
 Gladbach;4;Fabio Chiarodia;fabio-chiarodia;26588;https://www.ligainsider.de/fabio-chiarodia_26588/
 Gladbach;5;Joe Scally;joe-scally;23700;https://www.ligainsider.de/joe-scally_23700/
 Gladbach;6;Zento Uno;zento-uno;38869;https://www.ligainsider.de/zento-uno_38869/
@@ -111,7 +111,7 @@ SC Freiburg;10;Igor Matanovic;igor-matanovic;25780;https://www.ligainsider.de/ig
 SC Freiburg;11;Vincenzo Grifo;vincenzo-grifo;2361;https://www.ligainsider.de/vincenzo-grifo_2361/
 FC Augsburg;1;Finn Dahmen;finn-dahmen;18728;https://www.ligainsider.de/finn-dahmen_18728/
 FC Augsburg;2;Juma Bah;juma-bah;39047;https://www.ligainsider.de/juma-bah_39047/
-FC Augsburg;3;Chrislain Matsima;chrislain-matsima;26695;https://www.ligainsider.de/chrislain-matsima_26695/
+FC Augsburg;3;Yannik Keitel;yannik-keitel;22010;https://www.ligainsider.de/yannik-keitel_22010/
 FC Augsburg;4;Calvin Brackelmann;calvin-brackelmann;12771;https://www.ligainsider.de/calvin-brackelmann_12771/
 FC Augsburg;5;Marius Wolf;marius-wolf;5670;https://www.ligainsider.de/marius-wolf_5670/
 FC Augsburg;6;Robin Fellhauer;robin-fellhauer;24864;https://www.ligainsider.de/robin-fellhauer_24864/
@@ -167,8 +167,8 @@ Werder Bremen;11;Marco Gruell;marco-gruell;26702;https://www.ligainsider.de/marc
 SC Paderborn;1;Nahuel Noll;nahuel-noll;24594;https://www.ligainsider.de/nahuel-noll_24594/
 SC Paderborn;2;Felix Goetze;felix-goetze;10508;https://www.ligainsider.de/felix-goetze_10508/
 SC Paderborn;3;Tjark Scheller;tjark-scheller;36890;https://www.ligainsider.de/tjark-scheller_36890/
-SC Paderborn;4;Mattes Hansen;mattes-hansen;35894;https://www.ligainsider.de/mattes-hansen_35894/
-SC Paderborn;5;Jano Ter Horst;jano-ter-horst;36702;https://www.ligainsider.de/jano-ter-horst_36702/
+SC Paderborn;4;Jano Ter Horst;jano-ter-horst;36702;https://www.ligainsider.de/jano-ter-horst_36702/
+SC Paderborn;5;Clemens Lippmann;clemens-lippmann;38885;https://www.ligainsider.de/clemens-lippmann_38885/
 SC Paderborn;6;Santiago Castaneda;santiago-castaneda;37450;https://www.ligainsider.de/santiago-castaneda_37450/
 SC Paderborn;7;Tom Baack;tom-baack;7463;https://www.ligainsider.de/tom-baack_7463/
 SC Paderborn;8;Raphael Obermair;raphael-obermair;12780;https://www.ligainsider.de/raphael-obermair_12780/
