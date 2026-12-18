@@ -1,15 +1,15 @@
 ﻿verein;position;spieler;slug;spieler_ID;profil_URL
 Bayern München;1;Jonas Urbig;jonas-urbig;26101;https://www.ligainsider.de/jonas-urbig_26101/
-Bayern München;2;Sacha Boey;sacha-boey;23034;https://www.ligainsider.de/sacha-boey_23034/
+Bayern München;2;Josip Stanisic;josip-stanisic;20102;https://www.ligainsider.de/josip-stanisic_20102/
 Bayern München;3;Dayot Upamecano;dayot-upamecano;11541;https://www.ligainsider.de/dayot-upamecano_11541/
 Bayern München;4;Minjae Kim;minjae-kim;27022;https://www.ligainsider.de/minjae-kim_27022/
-Bayern München;5;Josip Stanisic;josip-stanisic;20102;https://www.ligainsider.de/josip-stanisic_20102/
+Bayern München;5;Alphonso Davies;alphonso-davies;20098;https://www.ligainsider.de/alphonso-davies_20098/
 Bayern München;6;Tom Bischof;tom-bischof;26133;https://www.ligainsider.de/tom-bischof_26133/
-Bayern München;7;Nathaniel Brown;nathaniel-brown;35857;https://www.ligainsider.de/nathaniel-brown_35857/
-Bayern München;8;Bara Sapoko Ndiaye;bara-sapoko-ndiaye;38779;https://www.ligainsider.de/bara-sapoko-ndiaye_38779/
-Bayern München;9;Lennart Karl;lennart-karl;38411;https://www.ligainsider.de/lennart-karl_38411/
-Bayern München;10;Luis Diaz;luis-diaz;22566;https://www.ligainsider.de/luis-diaz_22566/
-Bayern München;11;Alphonso Davies;alphonso-davies;20098;https://www.ligainsider.de/alphonso-davies_20098/
+Bayern München;7;Lennart Karl;lennart-karl;38411;https://www.ligainsider.de/lennart-karl_38411/
+Bayern München;8;Nathaniel Brown;nathaniel-brown;35857;https://www.ligainsider.de/nathaniel-brown_35857/
+Bayern München;9;Michael Olise;michael-olise;37170;https://www.ligainsider.de/michael-olise_37170/
+Bayern München;10;Serge Gnabry;serge-gnabry;4815;https://www.ligainsider.de/serge-gnabry_4815/
+Bayern München;11;Luis Diaz;luis-diaz;22566;https://www.ligainsider.de/luis-diaz_22566/
 Borussia Dortmund;1;Alexander Meyer;alexander-meyer;14604;https://www.ligainsider.de/alexander-meyer_14604/
 Borussia Dortmund;2;Joane Gadou;joane-gadou;37021;https://www.ligainsider.de/joane-gadou_37021/
 Borussia Dortmund;3;Waldemar Anton;waldemar-anton;5837;https://www.ligainsider.de/waldemar-anton_5837/
@@ -34,8 +34,8 @@ RB Leipzig;10;Romulo Cardoso;romulo-cardoso;38565;https://www.ligainsider.de/rom
 RB Leipzig;11;Antonio Nusa;antonio-nusa;37124;https://www.ligainsider.de/antonio-nusa_37124/
 Bayer Leverkusen;1;Mark Flekken;mark-flekken;4530;https://www.ligainsider.de/mark-flekken_4530/
 Bayer Leverkusen;2;Jarell Quansah;jarell-quansah;36489;https://www.ligainsider.de/jarell-quansah_36489/
-Bayer Leverkusen;3;Loic Bade;loic-bade;35823;https://www.ligainsider.de/loic-bade_35823/
-Bayer Leverkusen;4;Edmond Tapsoba;edmond-tapsoba;19022;https://www.ligainsider.de/edmond-tapsoba_19022/
+Bayer Leverkusen;3;Edmond Tapsoba;edmond-tapsoba;19022;https://www.ligainsider.de/edmond-tapsoba_19022/
+Bayer Leverkusen;4;Facundo Medina;facundo-medina;36418;https://www.ligainsider.de/facundo-medina_36418/
 Bayer Leverkusen;5;Miguel Gutierrez;miguel-gutierrez;24219;https://www.ligainsider.de/miguel-gutierrez_24219/
 Bayer Leverkusen;6;Equi Fernandez;equi-fernandez;38674;https://www.ligainsider.de/equi-fernandez_38674/
 Bayer Leverkusen;7;Ibrahim Maza;ibrahim-maza;35905;https://www.ligainsider.de/ibrahim-maza_35905/
@@ -45,7 +45,7 @@ Bayer Leverkusen;10;Patrik Schick;patrik-schick;7794;https://www.ligainsider.de/
 Bayer Leverkusen;11;Afonso Moreira;afonso-moreira;36841;https://www.ligainsider.de/afonso-moreira_36841/
 VfB Stuttgart;1;Dennis Seimen;dennis-seimen;35226;https://www.ligainsider.de/dennis-seimen_35226/
 VfB Stuttgart;2;Nikolas Nartey;nikolas-nartey;13737;https://www.ligainsider.de/nikolas-nartey_13737/
-VfB Stuttgart;3;Finn Jeltsch;finn-jeltsch;36816;https://www.ligainsider.de/finn-jeltsch_36816/
+VfB Stuttgart;3;Luca Jaquez;luca-jaquez;38305;https://www.ligainsider.de/luca-jaquez_38305/
 VfB Stuttgart;4;Dan Axel Zagadou;dan-axel-zagadou;12683;https://www.ligainsider.de/dan-axel-zagadou_12683/
 VfB Stuttgart;5;Maximilian Mittelstaedt;maximilian-mittelstaedt;6206;https://www.ligainsider.de/maximilian-mittelstaedt_6206/
 VfB Stuttgart;6;Atakan Karazor;atakan-karazor;10442;https://www.ligainsider.de/atakan-karazor_10442/
@@ -62,7 +62,7 @@ TSG Hoffenheim;5;Mats Rots;mats-rots;37794;https://www.ligainsider.de/mats-rots_
 TSG Hoffenheim;6;Leon Avdullahu;leon-avdullahu;38223;https://www.ligainsider.de/leon-avdullahu_38223/
 TSG Hoffenheim;7;Fisnik Asllani;fisnik-asllani;21986;https://www.ligainsider.de/fisnik-asllani_21986/
 TSG Hoffenheim;8;Alexander Prass;alexander-prass;27057;https://www.ligainsider.de/alexander-prass_27057/
-TSG Hoffenheim;9;Bambase Conte;bambase-conte;27420;https://www.ligainsider.de/bambase-conte_27420/
+TSG Hoffenheim;9;Patrick Wimmer;patrick-wimmer;26236;https://www.ligainsider.de/patrick-wimmer_26236/
 TSG Hoffenheim;10;Adam Hlozek;adam-hlozek;24095;https://www.ligainsider.de/adam-hlozek_24095/
 TSG Hoffenheim;11;Adam Daghim;adam-daghim;37622;https://www.ligainsider.de/adam-daghim_37622/
 Mainz 05;1;Robin Zentner;robin-zentner;3298;https://www.ligainsider.de/robin-zentner_3298/
@@ -154,21 +154,21 @@ Hamburger SV;9;David Moller Wolfe;david-moller-wolfe;37717;https://www.ligainsid
 Hamburger SV;10;Patson Daka;patson-daka;16774;https://www.ligainsider.de/patson-daka_16774/
 Hamburger SV;11;Albert Groenbaek;albert-groenbaek;35437;https://www.ligainsider.de/albert-groenbaek_35437/
 Werder Bremen;1;Karl Hein;karl-hein;25603;https://www.ligainsider.de/karl-hein_25603/
-Werder Bremen;2;Arthur;arthur;35904;https://www.ligainsider.de/arthur_35904/
+Werder Bremen;2;Oskar Wojcik;oskar-wojcik;38922;https://www.ligainsider.de/oskar-wojcik_38922/
 Werder Bremen;3;Amos Pieper;amos-pieper;7061;https://www.ligainsider.de/amos-pieper_7061/
-Werder Bremen;4;Oskar Wojcik;oskar-wojcik;38922;https://www.ligainsider.de/oskar-wojcik_38922/
-Werder Bremen;5;Mick Schmetgens;mick-schmetgens;37129;https://www.ligainsider.de/mick-schmetgens_37129/
+Werder Bremen;4;Mick Schmetgens;mick-schmetgens;37129;https://www.ligainsider.de/mick-schmetgens_37129/
+Werder Bremen;5;Arthur;arthur;35904;https://www.ligainsider.de/arthur_35904/
 Werder Bremen;6;Ludovit Reis;ludovit-reis;24555;https://www.ligainsider.de/ludovit-reis_24555/
-Werder Bremen;7;Chuki;chuki;38831;https://www.ligainsider.de/chuki_38831/
-Werder Bremen;8;Senne Lynen;senne-lynen;35359;https://www.ligainsider.de/senne-lynen_35359/
-Werder Bremen;9;Eren Dinkci;eren-dinkci;22008;https://www.ligainsider.de/eren-dinkci_22008/
-Werder Bremen;10;Niclas Fuellkrug;niclas-fuellkrug;1867;https://www.ligainsider.de/niclas-fuellkrug_1867/
-Werder Bremen;11;Marco Gruell;marco-gruell;26702;https://www.ligainsider.de/marco-gruell_26702/
+Werder Bremen;7;Senne Lynen;senne-lynen;35359;https://www.ligainsider.de/senne-lynen_35359/
+Werder Bremen;8;Eren Dinkci;eren-dinkci;22008;https://www.ligainsider.de/eren-dinkci_22008/
+Werder Bremen;9;Marco Gruell;marco-gruell;26702;https://www.ligainsider.de/marco-gruell_26702/
+Werder Bremen;10;Justin Njinmah;justin-njinmah;27480;https://www.ligainsider.de/justin-njinmah_27480/
+Werder Bremen;11;Niclas Fuellkrug;niclas-fuellkrug;1867;https://www.ligainsider.de/niclas-fuellkrug_1867/
 SC Paderborn;1;Nahuel Noll;nahuel-noll;24594;https://www.ligainsider.de/nahuel-noll_24594/
 SC Paderborn;2;Felix Goetze;felix-goetze;10508;https://www.ligainsider.de/felix-goetze_10508/
 SC Paderborn;3;Tjark Scheller;tjark-scheller;36890;https://www.ligainsider.de/tjark-scheller_36890/
-SC Paderborn;4;Jano Ter Horst;jano-ter-horst;36702;https://www.ligainsider.de/jano-ter-horst_36702/
-SC Paderborn;5;Clemens Lippmann;clemens-lippmann;38885;https://www.ligainsider.de/clemens-lippmann_38885/
+SC Paderborn;4;Jonah Sticker;jonah-sticker;38855;https://www.ligainsider.de/jonah-sticker_38855/
+SC Paderborn;5;Jano Ter Horst;jano-ter-horst;36702;https://www.ligainsider.de/jano-ter-horst_36702/
 SC Paderborn;6;Santiago Castaneda;santiago-castaneda;37450;https://www.ligainsider.de/santiago-castaneda_37450/
 SC Paderborn;7;Tom Baack;tom-baack;7463;https://www.ligainsider.de/tom-baack_7463/
 SC Paderborn;8;Raphael Obermair;raphael-obermair;12780;https://www.ligainsider.de/raphael-obermair_12780/
